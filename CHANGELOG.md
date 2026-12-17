@@ -7,10 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+> **Breaking:** `sparta-hss-spring-boot` now requires Spring Boot 4.2. Its actuator health API
+> lives in `org.springframework.boot.health.contributor`, and Jackson 3 (`tools.jackson.*`)
+> replaces Jackson 2. Upgrade your application to Spring Boot 4 first, following the
+> [4.0 migration guide](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide)
+> and the [4.1](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.1-Release-Notes)
+> and [4.2](https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.2-Release-Notes)
+> release notes. `sparta-hss-base` has no Spring dependency and is unaffected.
+
 ### Changed
 
-- Upgraded Spring Boot from 3.5.7 to 4.2.0, including the actuator health API and
-  Jackson 3 package changes.
+- Upgraded Spring Boot from 3.5.7 to 4.2.0, since 3.5 no longer receives OSS security
+  fixes. The web starter is now `spring-boot-starter-webmvc`, the Diameter health
+  indicator implements the relocated health contributor API, and Micrometer moves to
+  1.18.0.
 
 ## [2.1.0] - 2026-11-13
 
