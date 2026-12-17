@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [3.0.0] - 2026-12-17
+
 > **Breaking:** `sparta-hss-spring-boot` now requires Spring Boot 4.2. Its actuator health API
 > lives in `org.springframework.boot.health.contributor`, and Jackson 3 (`tools.jackson.*`)
 > replaces Jackson 2. Upgrade your application to Spring Boot 4 first, following the
@@ -86,7 +88,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (SAR, MAR, RTR), S6a (AIR, ULR, ISD, NOR, PUR) and harness connectivity.
   Individual cases run via `make run-e2e-single TEST=...`.
 
-[unreleased]: https://github.com/sipgate/sparta-hss-foss/compare/2.1.0...HEAD
+[unreleased]: https://github.com/sipgate/sparta-hss-foss/compare/3.0.0...HEAD
+[3.0.0]: https://github.com/sipgate/sparta-hss-foss/compare/2.1.0...3.0.0
 [2.1.0]: https://github.com/sipgate/sparta-hss-foss/compare/2.0.0...2.1.0
 [2.0.0]: https://github.com/sipgate/sparta-hss-foss/compare/1.0.0...2.0.0
 [1.0.0]: https://github.com/sipgate/sparta-hss-foss/compare/eb1f9e6...1.0.0
