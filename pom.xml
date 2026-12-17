@@ -80,7 +80,7 @@
         <sparta-diameter.version>0.1.14</sparta-diameter.version>
 
         <!-- shared third-party versions -->
-        <micrometer.version>1.16.5</micrometer.version>
+        <micrometer.version>1.18.0</micrometer.version>
         <jakarta.xml.bind.version>4.0.4</jakarta.xml.bind.version>
         <jaxb-runtime.version>4.0.6</jaxb-runtime.version>
         <instancio.version>5.5.1</instancio.version>

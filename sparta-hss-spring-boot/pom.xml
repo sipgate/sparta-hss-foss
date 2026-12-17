@@ -13,7 +13,7 @@
     <packaging>jar</packaging>
 
     <properties>
-        <spring-boot.version>3.5.7</spring-boot.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
         <!-- sparta-diameter uses Netty 4.2 APIs (MultiThreadIoEventLoopGroup). netty-bom must be
              imported BEFORE spring-boot-dependencies so its 4.2.x wins over Boot's 4.1.x
              management (with an imported BOM, a plain <netty.version> property override no
@@ -71,7 +71,7 @@
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-web</artifactId>
+            <artifactId>spring-boot-starter-webmvc</artifactId>
         </dependency>
         <dependency>
             <groupId>org.springframework.boot</groupId>
