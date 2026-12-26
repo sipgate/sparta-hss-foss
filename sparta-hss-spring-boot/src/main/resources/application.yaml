@@ -65,7 +65,6 @@ management:
             exposure:
                 include:
                     - health
-                    - metrics
                     - prometheus
     endpoint:
         health:

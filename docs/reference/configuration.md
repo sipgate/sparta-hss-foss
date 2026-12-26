@@ -119,8 +119,8 @@ Standard Spring Boot actuator properties — see the
 
 | Property                                      | Default                 | Environment variable                      | Description |
 |-----------------------------------------------|-------------------------|-------------------------------------------|-------------|
-| `management.endpoints.web.base-path`          | `/`                     | `MANAGEMENT_ENDPOINTS_WEB_BASE_PATH`      | Endpoints are exposed at the root: `/health`, `/metrics`, `/prometheus` |
-| `management.endpoints.web.exposure.include`   | `health`, `metrics`, `prometheus` | `MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE` | The actuator endpoints exposed over HTTP |
+| `management.endpoints.web.base-path`          | `/`                     | `MANAGEMENT_ENDPOINTS_WEB_BASE_PATH`      | Endpoints are exposed at the root: `/health`, `/prometheus` |
+| `management.endpoints.web.exposure.include`   | `health`, `prometheus`  | `MANAGEMENT_ENDPOINTS_WEB_EXPOSURE_INCLUDE` | The actuator endpoints exposed over HTTP |
 | `management.endpoint.health.show-details`     | `always`                | `MANAGEMENT_ENDPOINT_HEALTH_SHOW_DETAILS` | Health answers always carry the per-indicator details |
 
 Health groups: `live` = `ping` (the app is up), `ready` = `db` +
